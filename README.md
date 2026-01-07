@@ -1,4 +1,4 @@
-# Digital Green Resource Tracker - Mobile App
+# ResourceHub - Mobile App
 
 > Mobile application for viewing dashboards, utilization reports, and day-to-day resource tracking
 
@@ -8,7 +8,7 @@
 
 ## Overview
 
-The **Mobile App** provides field staff and managers with real-time access to resource tracking data, dashboards, and utilization reports. Built with Flutter for cross-platform iOS and Android support.
+**ResourceHub Mobile** provides field staff and managers with real-time access to resource tracking data, dashboards, and utilization reports. Built with Flutter for cross-platform iOS and Android support.
 
 ### Key Features
 
@@ -215,9 +215,8 @@ flutter test test/auth_test.dart
 
 ## License
 
-Internal use only - Digital Green Foundation
+Proprietary - Internal use only
 
 ## Support
 
 For issues or questions, contact the development team.
-
